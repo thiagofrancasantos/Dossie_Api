@@ -1,0 +1,6 @@
+@ApiDossie_HostAddress = http://localhost:5276
+
+GET {{ApiDossie_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
